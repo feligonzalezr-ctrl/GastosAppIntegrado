@@ -19,6 +19,22 @@ http://localhost:8081/api/usuarios/ping
 Gastos-service:
 http://localhost:8082/api/gastos/ping
 
+Mostrar las bases de datos
+
+Abre las consolas H2:
+- Usuarios: http://localhost:8081/h2-console
+
+- Gastos: http://localhost:8082/h2-console
+
+Comprueba las conexiones con sus respectivas URL JDBC:
+
+jdbc:h2:file:./data/usuariosdb
+
+jdbc:h2:file:./data/gastosdb
+
+
+Usuario sa, contraseña vacía.
+
 ## Funcionalidades principales
 
 - Registro e inicio de sesión de usuarios.
