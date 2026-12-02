@@ -1,0 +1,8 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+build/
+/captures
+.DS_Store
+# OJO: la pauta pide entregar el .jks y keystore.properties, por eso NO se ignoran
