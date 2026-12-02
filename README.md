@@ -10,9 +10,14 @@ El proyecto contempla una primera etapa (EP2), con funcionalidades locales, y un
 - **Asignatura:** DSY1105 – Desarrollo de Aplicaciones Móviles
 - **Equipo:** N.º 17
 - **Integrantes:**
-  - Felipe González – [Completar rol]
-  - [Nombre del segundo integrante] – [Completar rol]
+  - Felipe González –
 - **Repositorio:** https://github.com/feligonzalezr-ctrl/GastosAppIntegrado
+
+Usuarios-service:
+http://localhost:8081/api/usuarios/ping
+
+Gastos-service:
+http://localhost:8082/api/gastos/ping
 
 ## Funcionalidades principales
 
